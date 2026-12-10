@@ -71,6 +71,10 @@
   "name": "State Street Technology Select Sector SPDR ETF \u2022 Robinhood Token",
   "symbol": "XLK"
  },
+ "0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2": {
+  "name": "Starbucks \u2022 Robinhood Token",
+  "symbol": "SBUX"
+ },
  "0x1af6446f07eb1d97c546afc8c9544cbdf3ad5137": {
   "name": "AST SpaceMobile \u2022 Robinhood Token",
   "symbol": "ASTS"
@@ -94,6 +98,10 @@
  "0x1eebee7f74517e0279dfb09d25b0407beec3fdd6": {
   "name": "NuScale Power \u2022 Robinhood Token",
   "symbol": "SMR"
+ },
+ "0x22d8e3b004288da6da60195a17031eba47d537e7": {
+  "name": "Monster \u2022 Robinhood Token",
+  "symbol": "MNST"
  },
  "0x232b8ed6377be97813853b0ac104c4cda8378d1b": {
   "name": "Adobe \u2022 Robinhood Token",
@@ -339,6 +347,10 @@
   "name": "Cognizant \u2022 Robinhood Token",
   "symbol": "CTSH"
  },
+ "0x677406e6d47a78dd9416cad79d93f8551282e5f6": {
+  "name": "Chipotle \u2022 Robinhood Token",
+  "symbol": "CMG"
+ },
  "0x6e3dfd9f7e1649baa14d25cac18c94d62db10a54": {
   "name": "SoundHound AI \u2022 Robinhood Token",
   "symbol": "SOUN"
@@ -475,6 +487,10 @@
   "name": "SoFi Technologies \u2022 Robinhood Token",
   "symbol": "SOFI"
  },
+ "0x999129f011665f03516186bbf1a61476bc531323": {
+  "name": "Domino's Pizza \u2022 Robinhood Token",
+  "symbol": "DPZ"
+ },
  "0x99d9d8663545151603863c5acbd6fc3218899009": {
   "name": "Ambarella \u2022 Robinhood Token",
   "symbol": "AMBA"
@@ -491,9 +507,17 @@
   "name": "Penguin Solutions \u2022 Robinhood Token",
   "symbol": "PENG"
  },
+ "0x9b9c7ef9f0831dd4af6de6c525a04a792d577cc4": {
+  "name": "PepsiCo \u2022 Robinhood Token",
+  "symbol": "PEP"
+ },
  "0x9bff87700337babf5099e99f322f888dafb1d551": {
   "name": "Visa \u2022 Robinhood Token",
   "symbol": "V"
+ },
+ "0x9ceed531991d5c04c69a2497056c4b3e984bca4d": {
+  "name": "DoorDash \u2022 Robinhood Token",
+  "symbol": "DASH"
  },
  "0x9d9c6684f596f66a64c030b93a886d51fd4d7931": {
   "name": "Nebius Group \u2022 Robinhood Token",
@@ -706,6 +730,10 @@
  "0xd917b029c761d264c6a312bbbcda868658ef86a6": {
   "name": "USA Rare Earth \u2022 Robinhood Token",
   "symbol": "USAR"
+ },
+ "0xd938e7a9dfc827151815f0caa2da82dca01de137": {
+  "name": "Coca-Cola \u2022 Robinhood Token",
+  "symbol": "KO"
  },
  "0xd95b44124e475743a7589e68f3d74008a5536d44": {
   "name": "Salesforce \u2022 Robinhood Token",
