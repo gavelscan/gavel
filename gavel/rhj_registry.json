@@ -39,6 +39,10 @@
   "name": "United Microelectronics \u2022 Robinhood Token",
   "symbol": "UMC"
  },
+ "0x0ef754390ff70ee1f2326b3be86f3e51bd0e425c": {
+  "name": "DraftKings \u2022 Robinhood Token",
+  "symbol": "DKNG"
+ },
  "0x0f17206447090e464c277571124dd2688e48aea9": {
   "name": "Qualcomm \u2022 Robinhood Token",
   "symbol": "QCOM"
@@ -247,6 +251,10 @@
   "name": "Space Exploration Technologies Corp. Class A Common Stock \u2022 Robinhood Token",
   "symbol": "SPCX"
  },
+ "0x4cb1967bf60deeb4be4d3274dc319958eff2f0aa": {
+  "name": "Hasbro \u2022 Robinhood Token",
+  "symbol": "HAS"
+ },
  "0x4d21483a44bf67a86b77e3da301411880797d452": {
   "name": "Boeing \u2022 Robinhood Token",
   "symbol": "BA"
@@ -431,6 +439,10 @@
   "name": "Oklo \u2022 Robinhood Token",
   "symbol": "OKLO"
  },
+ "0x8b8daa9d27741528f567221ed724abb963d9ab26": {
+  "name": "Sony \u2022 Robinhood Token",
+  "symbol": "SONY"
+ },
  "0x8cf07c5a878945185d327aaa6e33faa95f95e7bf": {
   "name": "Celsius \u2022 Robinhood Token",
   "symbol": "CELH"
@@ -466,6 +478,10 @@
  "0x94b8aae43a1ccc08aa64b7d1f29b4d920af4a0c9": {
   "name": "GE Vernova \u2022 Robinhood Token",
   "symbol": "GEV"
+ },
+ "0x94e1c8e6009f4e4717388c02bed4c08f1fce7407": {
+  "name": "Spotify \u2022 Robinhood Token",
+  "symbol": "SPOT"
  },
  "0x95052ddcd5dc25641657424a8cf04834997e1730": {
   "name": "EchoStar \u2022 Robinhood Token",
